@@ -1,4 +1,4 @@
 **Diagrama de Classes**
 <br><br>
 
-![image](https://user-images.githubusercontent.com/101807154/236089716-064da8c3-efaf-48c7-9f6e-f693e889e077.png)
+![image](https://user-images.githubusercontent.com/101807154/236199466-c4248348-9b88-4262-8f45-80c272fdeac2.png)
